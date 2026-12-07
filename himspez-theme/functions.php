@@ -126,6 +126,8 @@ function hs_description() {
 add_action('wp_head', function () {
     $d = hs_description();
     if ($d) echo '<meta name="description" content="' . esc_attr($d) . '">' . "\n";
+    if (is_front_page() && !is_paged()) echo '<link rel="canonical" href="' . esc_url(home_url('/')) . '">' . "
+";
     echo '<meta property="og:site_name" content="ХимСпец"><meta property="og:locale" content="ru_RU">' . "\n";
     echo '<meta property="og:title" content="' . esc_attr(wp_get_document_title()) . '">' . "\n";
     if ($d) echo '<meta property="og:description" content="' . esc_attr($d) . '">' . "\n";
@@ -463,3 +465,5 @@ function hs_quick_nav() {
 }
 
 function hs_photo($name) { return get_template_directory_uri() . '/assets/photos/' . $name . '.jpg'; }
+
+add_filter('language_attributes', function ($o) { return preg_replace('/lang="[^"]*"/', 'lang="ru-RU"', $o); });
