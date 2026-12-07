@@ -2,7 +2,7 @@ import json,re,os,sys,urllib.request,urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 B="http://localhost:8099"; OUT="gh/docs"; BASE="/himspez-site/"
 idx=json.load(open("out/pages_index.json",encoding="utf8"))
-seen=set(); q=["/","/spravochnik/","/zapros-kp/","/kontakty/","/robots.txt"]+["/"+k.replace("+","/")+"/" for k in idx]
+seen=set(); q=["/","/spravochnik/","/zapros-kp/","/kontakty/","/robots.txt","/llms.txt"]+["/"+k.replace("+","/")+"/" for k in idx]
 os.makedirs(OUT,exist_ok=True)
 def get(u):
     try:

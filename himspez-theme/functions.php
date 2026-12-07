@@ -467,3 +467,28 @@ function hs_quick_nav() {
 function hs_photo($name) { return get_template_directory_uri() . '/assets/photos/' . $name . '.jpg'; }
 
 add_filter('language_attributes', function ($o) { return preg_replace('/lang="[^"]*"/', 'lang="ru-RU"', $o); });
+
+/* llms.txt: краткая карта сайта для ИИ-ассистентов (ChatGPT, Claude, Алиса и др.) */
+add_action('template_redirect', function () {
+    if (!isset($_SERVER['REQUEST_URI']) || strtok($_SERVER['REQUEST_URI'], '?') !== '/llms.txt') return;
+    header('Content-Type: text/plain; charset=utf-8');
+    echo "# ХимСпец
+
+> Производитель технической химии, лакокрасочных материалов и промышленных моющих средств. Москва, с 2009 года.
+
+";
+    echo "- Телефон: " . hs_opt('phone1') . "
+- E-mail: " . hs_opt('email') . "
+- Адрес: " . hs_opt('addr') . "
+- Время работы: " . hs_opt('hours') . "
+
+";
+    echo "## Разделы
+";
+    foreach (hs_top_categories() as $c) echo "- [" . $c['title'] . "](" . $c['url'] . "): " . (int) $c['n'] . " позиций
+";
+    echo "- [Справочник](" . get_post_type_archive_link('spravochnik') . "): свойства, применение и выбор материалов
+- [Запрос КП](" . home_url('/zapros-kp/') . ")
+";
+    exit;
+});
