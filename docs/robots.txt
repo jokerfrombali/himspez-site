@@ -1,0 +1,11 @@
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+Disallow: /?s=
+Disallow: /search/
+Disallow: /*?sort=
+Disallow: /*?limit=
+Disallow: /*?order=
+Disallow: /*?filter
+
+Sitemap: /himspez-site/wp-sitemap.xml
