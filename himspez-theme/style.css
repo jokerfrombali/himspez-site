@@ -233,3 +233,4 @@ details.faq div{padding-top:10px;color:var(--text)}
   .ftr__grid{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.hero__main p,.hero__main h1{color:#fff!important}.hero__main p{color:#e3eef7!important;text-shadow:0 1px 6px rgba(0,0,0,.4)}
