@@ -4,7 +4,7 @@
   <div class="wrap">
     <div class="ftr__grid">
       <div>
-        <a class="logo" href="<?php echo esc_url(home_url('/')); ?>" style="color:#fff"><img src="<?php echo esc_url(get_theme_file_uri('assets/img/logo-mark.svg')); ?>" width="40" height="40" alt=""><span>ХимСпец</span></a>
+        <a class="logo" href="<?php echo esc_url(home_url('/')); ?>" style="color:#fff"><img src="<?php echo esc_url(get_theme_file_uri('assets/img/himspezlogo.png')); ?>" width="244" height="57" alt="ХимСпец" class="logo__img logo__img--chip"></a>
         <p style="margin-top:12px">Научная разработка, производство и реализация технической химии, лакокрасочных материалов и профессиональных моющих средств с 2009 года.</p>
       </div>
       <div>

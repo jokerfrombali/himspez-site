@@ -1,0 +1,38 @@
+# ХимСпец
+
+> Производитель технической химии, лакокрасочных материалов и промышленных моющих средств. Москва, с 2009 года.
+
+- Телефон: +7 (495) 749-20-44
+- E-mail: info@himspez.ru
+- Адрес: 141196, Московская область, Щёлковский район, д. Богослово, стр. 100, 8а (Индустриальный парк)
+- Время работы: с 9:00 до 17:00
+
+## Разделы
+- [Эмали](/himspez-site/emali/): 77 позиций
+- [Грунтовки](/himspez-site/gruntovki/): 42 позиций
+- [Лаки](/himspez-site/laki/): 27 позиций
+- [Краски](/himspez-site/kraski/): 7 позиций
+- [Смывки](/himspez-site/smyvki/): 5 позиций
+- [Шпатлевки](/himspez-site/shpatlevki/): 8 позиций
+- [Герметики и клеи](/himspez-site/germetiki/): 23 позиций
+- [Кислоты](/himspez-site/kisloty/): 27 позиций
+- [Щелочи](/himspez-site/shhelochi/): 8 позиций
+- [Техническая химия](/himspez-site/texnicheskaya-ximiya/): 234 позиций
+- [Комплексообразователи](/himspez-site/kompleksoobrazovateli/): 7 позиций
+- [Трилон Б](/himspez-site/trilon-b/): 0 позиций
+- [Калий двухромовокислый ЧДА ГОСТ 4220-75](/himspez-site/kalij-dvuxromovokislyj-chda-gost-4220-75/): 0 позиций
+- [ГСО](/himspez-site/gso/): 1 позиций
+- [Растворители](/himspez-site/rastvoriteli/): 11 позиций
+- [Спирты](/himspez-site/spirty/): 3 позиций
+- [Автохимия и автокосметика](/himspez-site/avtoximiya-i-avtokosmetika/): 2 позиций
+- [Бытовая химия](/himspez-site/bytovaya-ximiya/): 0 позиций
+- [Жидкие технические моющие средства](/himspez-site/zhidkie-texnicheskie-moyushhie-sredstva/): 3 позиций
+- [Ингибитор Коррозии](/himspez-site/ingibitor-korrozii-sobstvennogo-proizvodstva/): 2 позиций
+- [Моющие средства для пищевой промышленности](/himspez-site/moyushhie-sredstva-dlya-pishhevoj-promyshlennosti/): 12 позиций
+- [Поверхностно-активные вещества (Павы)](/himspez-site/pavy/): 10 позиций
+- [Порошкообразные технические моющие средства](/himspez-site/poroshkoobraznye-texnicheskie-moyushhie-sredstva/): 7 позиций
+- [Препараты для пищевой промышленности](/himspez-site/preparaty-dlya-pishhevoj-promyshlennosti/): 4 позиций
+- [Средства для стирки](/himspez-site/sredstva-dlya-stirki/): 3 позиций
+- [Фосфатирующие составы и моющие композиции](/himspez-site/fosfatiruyushhie-sostavy-i-moyushhie-kompozicii/): 4 позиций
+- [Справочник](/himspez-site/spravochnik/): свойства, применение и выбор материалов
+- [Запрос КП](/himspez-site/zapros-kp/)

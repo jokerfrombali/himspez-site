@@ -22,8 +22,7 @@
   <div class="wrap">
     <div class="hdr__main">
       <a class="logo" href="<?php echo esc_url(home_url('/')); ?>" aria-label="ХимСпец — на главную">
-        <img src="<?php echo esc_url(get_theme_file_uri('assets/img/logo-mark.svg')); ?>" width="44" height="44" alt="">
-        <span>ХимСпец<small>производство · химия · ЛКМ</small></span>
+        <img src="<?php echo esc_url(get_theme_file_uri('assets/img/himspezlogo.png')); ?>" width="244" height="57" alt="ХимСпец — торгово-производственная компания" class="logo__img">
       </a>
       <div class="catbtn" id="catbtn">
         <button type="button" aria-expanded="false" aria-controls="mega"><span aria-hidden="true">☰</span> Каталог</button>

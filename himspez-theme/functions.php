@@ -147,6 +147,10 @@ add_filter('wp_robots', function ($r) {
 });
 add_filter('robots_txt', function ($out) {
     $out  = "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /?s=\nDisallow: /search/\nDisallow: /*?sort=\nDisallow: /*?limit=\nDisallow: /*?order=\nDisallow: /*?filter\n\n";
+    foreach (array('GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'PerplexityBot', 'YandexBot', 'YandexAdditional') as $bot) $out .= "User-agent: $bot
+Allow: /
+
+";
     $out .= "Sitemap: " . home_url('/wp-sitemap.xml') . "\n";
     return $out;
 }, 10, 1);
@@ -246,7 +250,7 @@ function hs_article_hub($post_id) {
 add_action('wp_head', function () {
     $org = array(
         '@context' => 'https://schema.org', '@type' => 'Organization', '@id' => home_url('/#org'),
-        'name' => 'ХимСпец', 'url' => home_url('/'), 'logo' => get_theme_file_uri('assets/img/logo.svg'),
+        'name' => 'ХимСпец', 'url' => home_url('/'), 'logo' => get_theme_file_uri('assets/img/himspezlogo.png'),
         'foundingDate' => '2009',
         'telephone' => hs_opt('phone1'), 'email' => hs_opt('email'),
         'address' => array('@type' => 'PostalAddress', 'postalCode' => '141196', 'addressRegion' => 'Московская область',
@@ -471,6 +475,7 @@ add_filter('language_attributes', function ($o) { return preg_replace('/lang="[^
 /* llms.txt: краткая карта сайта для ИИ-ассистентов (ChatGPT, Claude, Алиса и др.) */
 add_action('template_redirect', function () {
     if (!isset($_SERVER['REQUEST_URI']) || strtok($_SERVER['REQUEST_URI'], '?') !== '/llms.txt') return;
+    status_header(200);
     header('Content-Type: text/plain; charset=utf-8');
     echo "# ХимСпец
 

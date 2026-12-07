@@ -18,7 +18,7 @@ Text Domain: himspez
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Golos Text","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Rubik","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--blue);text-decoration:none}
 a:hover{color:var(--blue-d);text-decoration:underline}
@@ -43,6 +43,9 @@ p{margin:0 0 1em}
 /* header */
 .hdr{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
 .hdr__main{display:flex;align-items:center;gap:18px;padding:12px 0}
+@font-face{font-family:"Rubik";src:url(assets/fonts/rubik-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Rubik";src:url(assets/fonts/rubik-medium.woff2) format("woff2");font-weight:500 800;font-display:swap}
+.logo__img{height:46px;width:auto;display:block}.logo__img--chip{background:#fff;border-radius:8px;padding:6px 10px;height:50px}
 .logo{display:flex;align-items:center;gap:10px;color:var(--navy);font-weight:800;font-size:22px;letter-spacing:-.3px}
 .logo:hover{text-decoration:none;color:var(--navy)}
 .logo svg{flex:none}.logo small{display:block;font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.4px;text-transform:uppercase;line-height:1.1}
